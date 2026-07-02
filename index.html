@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAYDREAMING STUDIO | 白日夢影像工作室</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', 'Noto Sans TC', sans-serif; background-color: #FBFBFA; color: #1A1A1A; }
+        .font-serif-luxury { font-family: 'Cormorant Garamond', 'Noto Sans TC', serif; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- 1. HEADER -->
+    <nav class="w-full fixed top-0 left-0 z-50 bg-[#FBFBFA]/80 backdrop-blur-md px-8 py-6 flex justify-between items-baseline">
+        <a href="#" class="font-serif-luxury text-2xl tracking-widest font-semibold text-black">DAYDREAMING.</a>
+        <div class="hidden md:flex gap-12 text-xs tracking-widest font-light text-zinc-500">
+            <a href="#works" class="hover:text-black transition-colors">SELECTED WORKS</a>
+            <a href="#about" class="hover:text-black transition-colors">ABOUT</a>
+            <a href="#services" class="hover:text-black transition-colors">SERVICES</a>
+            <a href="#contact" class="hover:text-black transition-colors">CONTACT</a>
+        </div>
+    </nav>
+
+    <!-- 2. HERO -->
+    <section class="min-h-screen pt-32 px-8 md:px-16 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 space-y-8">
+            <div class="space-y-2">
+                <span class="text-xs tracking-widest text-zinc-400 font-mono uppercase">[ A-YING / VISUAL IDENTITY ]</span>
+                <h1 class="font-serif-luxury text-6xl md:text-7xl lg:text-8xl italic leading-none font-light">
+                    Daydreaming<br><span class="not-italic font-normal">in Light & Shape.</span>
+                </h1>
+            </div>
+            <p class="text-zinc-500 font-light leading-relaxed text-sm">
+                專注於高級時尚、極簡主義與生活感揉合的影像敘事。我們為具備遠見的品牌、職人與創作者，提供從商業攝影到品牌視覺識別的完整解方。
+            </p>
+            <div class="pt-4">
+                <a href="#contact" class="inline-block text-xs tracking-widest uppercase border-b border-black pb-2 hover:opacity-50 transition-opacity font-medium">
+                    Book a Session / 預約拍攝 →
+                </a>
+            </div>
+        </div>
+        <!-- 自動讀取 images/hero.jpg -->
+        <div class="lg:col-span-7 w-full aspect-[4/5] bg-zinc-100 overflow-hidden">
+            <img src="./images/hero.jpg" onerror="this.style.display='none'; this.parentNode.innerHTML='<div class=\'p-8 text-zinc-400 text-sm\'>請在 images 資料夾中放入 hero.jpg</div>'" class="w-full h-full object-cover animate-fade-in" alt="Hero">
+        </div>
+    </section>
+
+    <!-- 3. SELECTED WORKS (20件作品) -->
+    <section id="works" class="py-32 px-4 md:px-16 space-y-40">
+        <div class="px-4 border-l border-zinc-300">
+            <span class="text-xs tracking-widest text-zinc-400 font-mono">[ 02 / PORTFOLIO ]</span>
+            <h2 class="font-serif-luxury text-4xl md:text-5xl font-light mt-2">精選作品 / Selected Essays</h2>
+        </div>
+
+        <div class="space-y-40">
+            <!-- 01 - 02 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-16 items-start">
+                <div class="md:col-span-8">
+                    <div class="aspect-[16/9] bg-zinc-100 overflow-hidden">
+                        <img src="./images/work01.jpg" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="md:col-span-4 md:mt-24">
+                    <div class="aspect-[3/4] bg-zinc-100 overflow-hidden">
+                        <img src="./images/work02.jpg" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 03 - 04 -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-16">
+                <div class="md:col-span-5 md:ml-12">
+                    <div class="aspect-[4/5] bg-zinc-100 overflow-hidden">
+                        <img src="./images/work03.jpg" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="md:col-span-5 md:col-start-8 md:mt-40">
+                    <div class="aspect-[4/5] bg-zinc-100 overflow-hidden">
+                        <img src="./images/work04.jpg" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 核心美學宣言 -->
+            <div class="py-20 text-center max-w-3xl mx-auto">
+                <h3 class="font-serif-luxury text-3xl md:text-5xl italic font-light leading-snug text-zinc-800">
+                    "Photography is a conscious daydream. We strip away the noise to leave the core."
+                </h3>
+                <span class="text-[10px] tracking-widest text-zinc-400 block mt-6 font-mono">— 阿灜 / 美學宣言</span>
+            </div>
+
+            <!-- 05 - 20 號作品 -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+                <script>
+                    for(let i=5; i<=20; i++) {
+                        let isLarge = (i===16 || i===17);
+                        let colSpan = isLarge ? 'col-span-2' : '';
+                        let ratio = isLarge ? 'aspect-[16/9]' : (i%2===0 ? 'aspect-[3/4]' : 'aspect-[4/5]');
+                        let mt = (i%3===0) ? 'md:mt-12' : '';
+                        let num = i.toString().padStart(2, '0');
+                        document.write(`
+                            <div class="${colSpan} ${mt}">
+                                <div class="${ratio} bg-zinc-100 overflow-hidden">
+                                    <img src="./images/work${num}.jpg" class="w-full h-full object-cover" onerror="this.style.display='none';">
+                                </div>
+                            </div>
+                        `);
+                    }
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. ABOUT SECTION -->
+    <section id="about" class="py-32 px-8 md:px-16 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+        <div class="md:col-span-5 flex justify-center">
+            <div class="w-72 h-72 rounded-full bg-zinc-100 overflow-hidden border border-zinc-200">
+                <img src="./images/about.jpg" class="w-full h-full object-cover">
+            </div>
+        </div>
+        <div class="md:col-span-7 space-y-6">
+            <span class="text-xs tracking-widest text-zinc-400 font-mono uppercase">[ 03 / THE PHOTOGRAPHER ]</span>
+            <h2 class="font-serif-luxury text-4xl font-light">阿灜 / 白日夢影像主理人</h2>
+            <p class="text-zinc-600 font-light leading-relaxed text-sm md:text-base">
+                光影是理性的幾何，情感是感性的留白。在台北，我用極簡的視覺語彙與高對比的光影控制，為物件與人物尋找最精準的定格。我們剔除多餘的嘈雜，只留下視覺的核心。這是一場關於影像的實驗，也是你品牌與形象的當代重塑。
+            </p>
+        </div>
+    </section>
+
+    <!-- 5. SERVICES -->
+    <section id="services" class="py-32 bg-[#F5F5F3] px-8 md:px-16">
+        <div class="max-w-6xl mx-auto space-y-16">
+            <div class="text-center">
+                <span class="text-xs tracking-widest text-zinc-400 font-mono">[ 04 / SERVICES ]</span>
+                <h2 class="font-serif-luxury text-4xl font-light mt-2">服務範疇 與 視覺策略</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 pt-8">
+                <div class="space-y-4 bg-white p-8 rounded-sm border border-zinc-100">
+                    <h3 class="font-serif-luxury text-2xl font-medium">01 / 品牌形象與商業攝影</h3>
+                    <p class="text-zinc-500 font-light text-xs leading-relaxed pt-2">適合精品、服飾與創業者。前期風格策劃到現場控光，建立國際級視覺識別（Visual ID）。</p>
+                </div>
+                <div class="space-y-4 bg-white p-8 rounded-sm border border-zinc-100">
+                    <h3 class="font-serif-luxury text-2xl font-medium">02 / 職人與個人形象</h3>
+                    <p class="text-zinc-500 font-light text-xs leading-relaxed pt-2">專為藝人、創作者量身打造。拒絕公式大頭照，溫柔引導捕捉深層眼神張力。</p>
+                </div>
+                <div class="space-y-4 bg-white p-8 rounded-sm border border-zinc-100">
+                    <h3 class="font-serif-luxury text-2xl font-medium">03 / 白日夢攝影美學教學</h3>
+                    <p class="text-zinc-500 font-light text-xs leading-relaxed pt-2">親授系統化實戰工作流，深度解析商業打光技巧與進階 Photoshop 階層後製思維。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. BOOKING FORM -->
+    <section id="contact" class="py-32 px-8 md:px-16 max-w-3xl mx-auto">
+        <div class="text-center space-y-4 mb-16">
+            <span class="text-xs tracking-widest text-zinc-400 font-mono uppercase">[ 05 / CONTACT & BOOKING ]</span>
+            <h2 class="font-serif-luxury text-4xl font-light">開始你的視覺企劃 / Start a Project</h2>
+        </div>
+        <form class="space-y-12 text-sm font-light text-zinc-700">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="flex flex-col space-y-2">
+                    <label class="text-xs tracking-widest text-zinc-400 font-mono">您的姓名 / 品牌名稱 *</label>
+                    <input type="text" class="bg-transparent border-b border-zinc-300 focus:border-black focus:outline-none py-2 transition-colors">
+                </div>
+                <div class="flex flex-col space-y-2">
+                    <label class="text-xs tracking-widest text-zinc-400 font-mono">電子信箱 Email *</label>
+                    <input type="email" class="bg-transparent border-b border-zinc-300 focus:border-black focus:outline-none py-2 transition-colors">
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="flex flex-col space-y-2">
+                    <label class="text-xs tracking-widest text-zinc-400 font-mono">LINE ID / 電話 *</label>
+                    <input type="text" class="bg-transparent border-b border-zinc-300 focus:border-black focus:outline-none py-2 transition-colors">
+                </div>
+                <div class="flex flex-col space-y-2">
+                    <label class="text-xs tracking-widest text-zinc-400 font-mono">想預約的服務</label>
+                    <select class="bg-transparent border-b border-zinc-300 focus:border-black focus:outline-none py-2 transition-colors cursor-pointer">
+                        <option>品牌與商業攝影 (Commercial)</option>
+                        <option>個人與職人形象 (Portrait)</option>
+                        <option>攝影實戰大師課 (Academy)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="text-center pt-6">
+                <button type="button" onclick="alert('您的需求已順利送出。阿灜將會於 24 小時內與您聯絡。')" class="bg-black text-white text-xs tracking-widest uppercase px-12 py-4 hover:bg-zinc-800 transition-colors rounded-sm">
+                    SUBMIT INQUIRY / 送出美學邀請
+                </button>
+            </div>
+        </form>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="py-12 border-t border-zinc-100 bg-white text-center text-[10px] font-mono tracking-widest text-zinc-400 space-y-2">
+        <div>LINE: dragon82434 | IG: @aying_photo</div>
+        <div>© 2026 DAYDREAMING STUDIO. ALL RIGHTS RESERVED.</div>
+    </footer>
+
+</body>
+</html>
